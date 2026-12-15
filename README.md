@@ -37,7 +37,7 @@ Please install the following before running the project:
 - Visual Studio Code (or another code editor)
 How to Run the Project
 1. Clone the repository
-git clone <YOUR_GITLAB_REPOSITORY_URL>
+git clone (https://github.com/vidyamadhu250-alt/DemoQA_Automation)
 2. Open the project folder
 cd DemoQA_Automation
 3. Install the dependencies
@@ -78,4 +78,4 @@ Project Requirements Covered
 - Configured automatic screenshot, video and trace capture for failed tests.
 - Integrated Allure reporting to view test execution results.
 GitLab Repository
-GitLab Repository URL: <ADD YOUR GITLAB REPOSITORY URL HERE>
+GitLab Repository URL: https://github.com/vidyamadhu250-alt/DemoQA_Automation
