@@ -1,0 +1,17 @@
+
+{
+  "firstName": "Vidya",
+  "lastName": "Madhu",
+  "email": "vidya.madhu@gmail.com",
+  "age": 28,
+  "salary": 35000,
+  "department": "QA",
+  "updatedEmployee": {
+    "firstName": "Vidya",
+    "lastName": "Madhu",
+    "email": "vidya.updated@gmail.com",
+    "age": 29,
+    "salary": 45000,
+    "department": "Automation"
+  }
+}

@@ -1,0 +1,8 @@
+
+{
+  "searchBook": "JavaScript",
+  "expectedBook": "Learning JavaScript Design Patterns",
+  "expectedAuthor": "Addy Osmani",
+  "expectedPublisher": "O'Reilly Media",
+  "invalidSearch": "XYZ12345"
+}

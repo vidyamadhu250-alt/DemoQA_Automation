@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+
+# Playwright results
+test-results/
+playwright-report/
+
+# Allure generated reports
+allure-results/
+allure-report/
+
+# Logs
+*.log
+
+# Downloaded test files
+test-data/downloads/

@@ -1,0 +1,19 @@
+
+{
+  "validUser": {
+    "firstName": "Arun",
+    "lastName": "Menon",
+    "email": "arun.menon@gmail.com",
+    "mobile": "9123456780",
+    "gender": "Male",
+    "dateOfBirth": "15 May 2001",
+    "subjects": ["Maths", "Physics", "Chemistry"],
+    "address": "Kochi, Kerala, India",
+    "state": "NCR",
+    "city": "Delhi"
+  },
+  "invalidUser": {
+    "email": "arun123",
+    "mobile": "123"
+  }
+}
